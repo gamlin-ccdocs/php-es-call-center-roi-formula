@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/es-call-center-roi-formula",
+    "description": "Formula ROI de Call Center: Como Calcular y Mejorar",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "call",
+        "center",
+        "roi",
+        "formula"
+    ],
+    "homepage": "https://vicistack.com/blog/es-call-center-roi-formula/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\EsCallCenterRoiFormula\\": "src/"
+        }
+    }
+}
